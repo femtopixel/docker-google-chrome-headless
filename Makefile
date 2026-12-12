@@ -1,6 +1,6 @@
-VERSION ?= 161.0.8198.0
+VERSION ?= 161.0.8212.0
 CACHE ?= --no-cache=1
-REVISION ?= 1763553
+REVISION ?= 1770789
 archs = amd64 i386
 
 .PHONY: all build publish
